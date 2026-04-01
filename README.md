@@ -1,4 +1,4 @@
-# -Primeira_e_-ltima_ocorr-ncia_de_uma-_tring
+# -Primeira_e_-ltima_ocorr-ncia_de_uma-string
 # Primeira e última ocorrência de uma string # Faça um programa que leia uma frase pelo teclado e mostre quantas vezes aparece a letra "A", 
 # em que posição ela aparece a primeira vez e; # em que posição ela aparece a última vez.
 
